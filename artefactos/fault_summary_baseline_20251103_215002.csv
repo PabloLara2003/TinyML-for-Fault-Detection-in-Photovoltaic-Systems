@@ -1,0 +1,6 @@
+fault_type,events,minutes_total
+derating,1,0.0
+hotspot_mismatch,0,0.0
+soiling,7,508320.0
+transient_shading,1513,9185.0
+trip_ac,61,232.0

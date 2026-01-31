@@ -1,0 +1,5 @@
+0,derating
+1,hotspot_mismatch
+2,normal
+3,transient_shading
+4,trip_ac

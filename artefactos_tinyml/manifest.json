@@ -1,0 +1,25 @@
+{
+  "D_IN": 7,
+  "D_LDA": 4,
+  "NPROTOS": 2996,
+  "PROTO_K": 5,
+  "PROTO_T": 1.5,
+  "macro_f1_val": 0.8932547340289945,
+  "est_p95_ms": 1.5266320400500628,
+  "classes": {
+    "0": "derating",
+    "1": "hotspot_mismatch",
+    "2": "normal",
+    "3": "transient_shading",
+    "4": "trip_ac"
+  },
+  "scaler": {
+    "type": "StandardScaler",
+    "note": "usar preprocess_project en firmware"
+  },
+  "weights_source": "LinearSVC|uniform",
+  "alloc_cap_normal_frac": 0.45,
+  "alloc_boosts": {
+    "hotspot_mismatch": 1.2
+  }
+}
